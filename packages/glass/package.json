@@ -78,7 +78,8 @@
     "@crystalflux/timed-button-glass": "^0.1.0",
     "@crystalflux/toast-glass": "^0.1.0",
     "@crystalflux/tooltip": "^0.1.0",
-    "@crystalflux/tooltip-glass": "^0.1.0"
+    "@crystalflux/tooltip-glass": "^0.1.0",
+    "@crystalflux/voice-orb": "^0.1.0"
   },
   "peerDependencies": {
     "react": ">=18",

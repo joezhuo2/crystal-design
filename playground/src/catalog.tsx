@@ -47,6 +47,7 @@ import { entry as timedButtonEntry } from './entries/timed-button'
 import { entry as smoothRangeEntry } from './entries/smooth-range'
 import { entry as introLoaderEntry } from './entries/intro-loader'
 import { entry as thinkingOrbEntry } from './entries/thinking-orb'
+import { entry as voiceOrbEntry } from './entries/voice-orb'
 import { entry as glideEffectEntry } from './entries/glide-effect'
 import { entry as followEffectEntry } from './entries/follow-effect'
 import { entry as focusEffectEntry } from './entries/focus-effect'
@@ -266,6 +267,7 @@ export const catalog: Entry[] = [
   smoothRangeEntry,
   introLoaderEntry,
   thinkingOrbEntry,
+  voiceOrbEntry,
   glideEffectEntry,
   followEffectEntry,
   focusEffectEntry,

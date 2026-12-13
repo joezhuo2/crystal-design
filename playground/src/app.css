@@ -479,6 +479,37 @@ h1 {
   transform: translate(0);
 }
 
+.orb-wall {
+  display: grid;
+  grid-template-columns: repeat(5, auto);
+  gap: 14px 24px;
+  justify-items: center;
+}
+
+.orb-wall figure {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  margin: 0;
+}
+
+.orb-wall figcaption {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.orb-wall [data-picked] figcaption {
+  color: var(--fg);
+}
+
+.thumb .orb-wall {
+  scale: 0.62;
+}
+
+.thumb .orb-wall figcaption {
+  display: none;
+}
+
 code,
 pre {
   font-family: ui-monospace, Consolas, monospace;

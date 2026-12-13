@@ -6,20 +6,20 @@ export const entry: Entry = {
   name: 'Thinking Orb',
   pkg: '@crystalflux/thinking-orb',
   category: 'Feedback',
-  description: 'Five dotted orbs that show an assistant is thinking.',
+  description: 'Fifteen dotted orbs that show an assistant is thinking.',
   glass: false,
   backdrop: 'none',
   controls: [
     { key: 'variant', label: 'Variant', type: 'select', options: [...orbVariants], value: 'lattice' },
-    { key: 'size', label: 'Size', type: 'range', min: 16, max: 160, value: 64 },
+    { key: 'size', label: 'Size', type: 'range', min: 16, max: 96, value: 64 },
     { key: 'speed', label: 'Speed (%)', type: 'range', min: 25, max: 300, value: 100 },
     { key: 'color', label: 'Color', type: 'color', value: '#ffffff' },
     { key: 'paused', label: 'Paused', type: 'toggle', value: false },
   ],
   render: (v) => (
-    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '14px 24px', justifyContent: 'center' }}>
+    <div className="orb-wall">
       {orbVariants.map((variant) => (
-        <figure key={variant} style={{ display: 'grid', justifyItems: 'center', gap: 10, margin: 0 }}>
+        <figure key={variant} data-picked={variant === v.variant || undefined}>
           <ThinkingOrb
             variant={variant}
             size={v.size as number}
@@ -27,7 +27,7 @@ export const entry: Entry = {
             color={changed(entry, v, 'color') ? (v.color as string) : undefined}
             paused={v.paused as boolean}
           />
-          <figcaption style={{ fontSize: 12, opacity: variant === v.variant ? 1 : 0.55 }}>{variant}</figcaption>
+          <figcaption>{variant}</figcaption>
         </figure>
       ))}
     </div>
