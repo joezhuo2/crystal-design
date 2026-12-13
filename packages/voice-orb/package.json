@@ -1,0 +1,39 @@
+{
+  "name": "@crystalflux/voice-orb",
+  "version": "0.1.0",
+  "description": "Dotted canvas orbs that move with a voice level, for React",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joezhuo2/crystal-design.git",
+    "directory": "packages/voice-orb"
+  },
+  "homepage": "https://crystal-design.vercel.app/#/voice-orb",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "vite build --config ../../vite.lib.ts && tsc -p ."
+  },
+  "dependencies": {
+    "@crystalflux/thinking-orb": "^0.1.0"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
