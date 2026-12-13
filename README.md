@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://crystal-design.vercel.app"><img src="https://img.shields.io/badge/playground-live-a8e0ff?logo=vercel&logoColor=white" alt="playground"></a>
-  <a href="#features"><img src="https://img.shields.io/badge/components-52-a8e0ff" alt="52 components"></a>
+  <a href="#features"><img src="https://img.shields.io/badge/components-53-a8e0ff" alt="53 components"></a>
   <a href="https://react.dev"><img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white" alt="React 19"></a>
   <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-7-3178C6?logo=typescript&logoColor=white" alt="TypeScript 7"></a>
   <a href="https://vite.dev"><img src="https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white" alt="Vite 8"></a>
@@ -67,6 +67,7 @@ Themed components and effects, styled with plain CSS variables instead of glass:
 - **[Timed Button](https://crystal-design.vercel.app/#/timed-button)** (`TimedButton`, `@crystalflux/timed-button`): action button that arms a timed undo window with a burning fuse.
 - **[Smooth Range](https://crystal-design.vercel.app/#/smooth-range)** (`SmoothRange`, `@crystalflux/smooth-range`): native range input whose value eases toward the clicked point.
 - **[Intro Loader](https://crystal-design.vercel.app/#/intro-loader)** (`IntroLoader`, `@crystalflux/intro-loader`): boot-style loading overlay that steps through stages with a progress bar and flickering hex readout.
+- **[Thinking Orb](https://crystal-design.vercel.app/#/thinking-orb)** (`ThinkingOrb`, `@crystalflux/thinking-orb`): five dotted canvas orbs (lattice, bloom, ripple, gather, knot) that show an assistant is thinking, in any size and colour.
 
 Effects, animations and transitions that wrap any element, glass or not:
 
