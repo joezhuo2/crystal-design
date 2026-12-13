@@ -256,12 +256,12 @@ function List({ section }: { section: Section }) {
 
 type Backdrop = { kind: string; text: string; color: string; image: string }
 
-const initialBackdrop: Backdrop = { kind: 'text', text: 'Crystal', color: '', image: '' }
+const initialBackdrop = (entry: Entry): Backdrop => ({ kind: entry.backdrop ?? 'text', text: 'Crystal', color: '', image: '' })
 
 function Detail({ entry }: { entry: Entry }) {
   const [values, setValues] = useState<Values>(() => defaultsOf(entry))
   const [view, setView] = useState<'preview' | 'code'>('preview')
-  const [backdrop, setBackdrop] = useState<Backdrop>(initialBackdrop)
+  const [backdrop, setBackdrop] = useState<Backdrop>(() => initialBackdrop(entry))
   const set = (key: string, value: Values[string]) => setValues((current) => ({ ...current, [key]: value }))
   const setBack = (patch: Partial<Backdrop>) => setBackdrop((current) => ({ ...current, ...patch }))
 
@@ -270,7 +270,7 @@ function Detail({ entry }: { entry: Entry }) {
       setTimeout(() => {
         if (backdrop.image) URL.revokeObjectURL(backdrop.image)
         setValues(defaultsOf(entry))
-        setBackdrop(initialBackdrop)
+        setBackdrop(initialBackdrop(entry))
         done()
       }, 600),
     )

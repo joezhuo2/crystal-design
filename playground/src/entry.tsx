@@ -17,6 +17,7 @@ export type Entry = {
   description: string
   glass?: boolean
   hover?: boolean
+  backdrop?: 'text' | 'gradient' | 'image' | 'none'
   controls: Control[]
   render: (values: Values) => ReactNode
   code: (values: Values) => string
