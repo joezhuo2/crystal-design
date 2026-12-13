@@ -1,6 +1,6 @@
 # @crystalflux/thinking-orb
 
-Dotted canvas orbs that show an assistant is thinking, for React. Five variants: `lattice`, `bloom`, `ripple`, `gather` and `knot`.
+Dotted canvas orbs that show an assistant is thinking, for React. Fifteen variants: `lattice`, `bloom`, `ripple`, `gather`, `knot`, `galaxy`, `tesseract`, `mobius`, `vortex`, `hourglass`, `rain`, `halftone`, `fireflies`, `iris` and `fountain`. `OrbCanvas` draws your own dots the same way.
 
 ```bash
 npm install @crystalflux/thinking-orb
